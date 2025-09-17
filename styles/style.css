@@ -6,7 +6,7 @@
 --color-terciario: #273F4F;
 --color-cuaternario: #835c65;
 --color-quinario: #272727;
---color-hoover: yellow;
+--color-hoover: rgb(0, 238, 255);
 
 --fuente-montserrat: 'Montserrat', sans serif;
 --fuente-krona: 'Krona One', sans serif;
@@ -156,6 +156,12 @@ body {
     color: var(--color-primario);
     text-align: center;
     font-size: 1.5rem;
+}
+
+footer p {
+  color: var(--color-hoover); 
+  font-size: 1.5rem;
+  font-weight: bold;
 }
 
 @media (max-width: 1200px) {
